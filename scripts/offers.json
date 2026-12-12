@@ -1,63 +1,8 @@
 {
-  "updated": "11 Dec 2026, 11:05",
-  "updated_iso": "2026-12-11T11:05:00.572497",
-  "total": 12,
+  "updated": "12 Dec 2026, 11:24",
+  "updated_iso": "2026-12-12T11:24:27.018505",
+  "total": 7,
   "offers": [
-    {
-      "bank": "Seylan Bank",
-      "bank_id": "seylan",
-      "title": "DSI OFFER",
-      "discount": "25% off",
-      "category": "Other",
-      "merchant": "",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-31",
-      "url": "https://www.seylan.lk/promotions/cards"
-    },
-    {
-      "bank": "Seylan Bank",
-      "bank_id": "seylan",
-      "title": "Prasad Textiles",
-      "discount": "10% off",
-      "category": "Other",
-      "merchant": "",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-31",
-      "url": "https://www.seylan.lk/promotions/cards"
-    },
-    {
-      "bank": "Seylan Bank",
-      "bank_id": "seylan",
-      "title": "Prasad Fashion Square",
-      "discount": "20% off",
-      "category": "Shopping",
-      "merchant": "",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-31",
-      "url": "https://www.seylan.lk/promotions/cards"
-    },
-    {
-      "bank": "Seylan Bank",
-      "bank_id": "seylan",
-      "title": "SOFTLOGIC BRANDS",
-      "discount": "30% off",
-      "category": "Other",
-      "merchant": "",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-31",
-      "url": "https://www.seylan.lk/promotions/cards"
-    },
-    {
-      "bank": "Seylan Bank",
-      "bank_id": "seylan",
-      "title": "Piyarathna Tex",
-      "discount": "20% off",
-      "category": "Other",
-      "merchant": "",
-      "valid_from": "2026-12-11",
-      "valid_to": "2026-12-31",
-      "url": "https://www.seylan.lk/promotions/cards"
-    },
     {
       "bank": "Sampath Bank",
       "bank_id": "sampath",
@@ -65,7 +10,7 @@
       "discount": "Special Offer",
       "category": "Shopping",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -76,7 +21,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -87,7 +32,7 @@
       "discount": "Special Offer",
       "category": "Health",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -98,7 +43,7 @@
       "discount": "Special Offer",
       "category": "Travel",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -109,7 +54,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -120,7 +65,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -131,7 +76,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-11",
+      "valid_from": "2026-12-12",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     }
