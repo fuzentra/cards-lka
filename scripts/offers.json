@@ -1,6 +1,6 @@
 {
-  "updated": "12 Dec 2026, 11:24",
-  "updated_iso": "2026-12-12T11:24:27.018505",
+  "updated": "13 Dec 2026, 09:15",
+  "updated_iso": "2026-12-13T09:15:49.190184",
   "total": 7,
   "offers": [
     {
@@ -10,7 +10,7 @@
       "discount": "Special Offer",
       "category": "Shopping",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -21,7 +21,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -32,7 +32,7 @@
       "discount": "Special Offer",
       "category": "Health",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -43,7 +43,7 @@
       "discount": "Special Offer",
       "category": "Travel",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -54,7 +54,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -65,7 +65,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     },
@@ -76,7 +76,7 @@
       "discount": "Special Offer",
       "category": "Other",
       "merchant": "",
-      "valid_from": "2026-12-12",
+      "valid_from": "2026-12-13",
       "valid_to": "2026-12-31",
       "url": "https://www.sampath.lk/en/promotions"
     }
